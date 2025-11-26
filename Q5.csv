@@ -1,0 +1,15 @@
+Age,Income,Gender,MaritalStatus,Buys
+Young,High,Female,Single,Yes
+Young,High,Female,Married,Yes
+Middle,High,Female,Single,Yes
+Old,Medium,Female,Single,No
+Old,Low,Male,Married,No
+Old,Low,Male,Single,No
+Middle,Low,Male,Married,Yes
+Young,Medium,Female,Single,Yes
+Young,Low,Male,Married,No
+Middle,Medium,Female,Married,Yes
+Middle,High,Male,Single,Yes
+Old,Medium,Male,Married,No
+Young,Low,Female,Married,Yes
+Old,High,Female,Single,No

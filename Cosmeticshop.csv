@@ -1,0 +1,15 @@
+ID,Gender,Age,Income,Student,Prev,Buys
+1,Female,Young,High,No,No,Yes
+2,Female,Young,High,No,Yes,Yes
+3,Female,Middle,High,No,No,Yes
+4,Female,Old,Medium,No,No,No
+5,Male,Old,Low,Yes,No,No
+6,Male,Old,Low,Yes,Yes,No
+7,Male,Middle,Low,Yes,Yes,Yes
+8,Female,Young,Medium,No,No,Yes
+9,Male,Young,Low,Yes,No,No
+10,Female,Middle,Medium,Yes,Yes,Yes
+11,Male,Middle,High,No,No,Yes
+12,Male,Old,Medium,Yes,No,No
+13,Female,Young,Low,Yes,Yes,Yes
+14,Female,Old,High,No,No,No
